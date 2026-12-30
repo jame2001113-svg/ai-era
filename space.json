@@ -1,0 +1,13 @@
+{
+  "description": "A股、纳斯达克和黄金行情综合网站，让用户在一个页面查看三类市场的行情。",
+  "entry": "client/dist/index.html",
+  "name": "A股纳斯达克黄金综合站",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "agu-na-si-da-ke-huang-jin-zong-he-zhan",
+  "targets": [
+    "mobile",
+    "desktop",
+    "widget"
+  ]
+}
